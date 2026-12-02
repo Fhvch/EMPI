@@ -1,0 +1,283 @@
+{
+  "took" : 7,
+  "timed_out" : false,
+  "hits" : {
+    "total" : {
+      "value" : 30,
+      "relation" : "eq"
+    },
+    "max_score" : 1.0,
+    "hits" : [
+      {
+        "_index" : "hb",
+        "_id" : "1000",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung unveils Galaxy Z Fold with a larger display",
+          "textBody" : "Samsung Electronics unveiled the new Galaxy Z Fold smartphone with a larger foldable display and a brighter camera. The company said the phone will reach the market in India and Europe next month. Analysts expect the fold device to compete with Apple and Google phones."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1001",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung chip profit rebounds on AI memory demand",
+          "textBody" : "Samsung reported a rebound in chip profit as demand for AI memory chips grew. The company said high bandwidth memory sales to Nvidia and other customers increased. Samsung expects the memory chip market to stay strong next year."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1002",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Lee Jae-yong meets suppliers in India",
+          "textBody" : "Samsung chairman Lee Jae-yong visited the smartphone factory in Noida, India. Lee met local suppliers and discussed expanding production of Galaxy phones. India is the largest market for Samsung mobile devices in South Asia."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1003",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Galaxy Watch gets new health features",
+          "textBody" : "Samsung added new health features to the Galaxy Watch, including sleep tracking and an improved heart sensor. The watch update arrives for users of Galaxy smartphones. The company said the watch display is now brighter outdoors."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1004",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung and Google expand Android partnership",
+          "textBody" : "Samsung and Google announced a wider partnership on Android and Gemini AI features for Galaxy phones. The Google assistant will run on the Galaxy smartphone and the Galaxy Watch. Analysts say the deal helps both companies compete with Apple."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1005",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung display supplies OLED screens to Apple",
+          "textBody" : "Samsung Display will supply OLED screens for the next Apple iPhone. The display unit of the company remains the largest maker of smartphone screens. Market share of Samsung in OLED panels is above fifty percent."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1006",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Galaxy S series camera upgrade leaked",
+          "textBody" : "A leak shows the next Galaxy S phone will get a new camera sensor with better zoom. The Samsung smartphone camera will use AI processing for night photos. The phone display may also get a new anti reflection layer."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1007",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung foundry wins new chip orders",
+          "textBody" : "Samsung foundry business won new chip orders from a US company for two nanometer production. The chip factory in Texas will start production next year. Samsung competes with TSMC in the foundry market."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1008",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung Galaxy Fold sales in India grow",
+          "textBody" : "Sales of the Galaxy Z Fold and Flip phones in India grew strongly this quarter. Samsung said the foldable smartphone segment is the fastest growing in the market. The company plans more retail stores in India."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1009",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung smartphone shipments top global market",
+          "textBody" : "Samsung remained the top smartphone vendor by shipments in the global market, ahead of Apple and Xiaomi. Galaxy A series phones drove most of the volume. The company expects mobile demand to stay stable."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1010",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung TV lineup adds AI picture engine",
+          "textBody" : "Samsung presented a new TV lineup with an AI picture engine and a brighter display. The company said the screen technology improves contrast and color. Samsung has led the global TV market for many years."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1011",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung invests in battery and display plants",
+          "textBody" : "Samsung announced new investment in battery and display plants in Korea. The company said the investment will support production of OLED screens for laptops and phones. Lee Jae-yong called the investment a long term priority."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1012",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Galaxy Watch Ultra review",
+          "textBody" : "The Galaxy Watch Ultra offers a large display, a strong battery and new fitness features. The Samsung watch works best with a Galaxy smartphone. Reviewers praised the screen and the health sensors."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1013",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung memory chip prices rise",
+          "textBody" : "Memory chip prices rose for the third month, which helps Samsung and SK Hynix. Samsung is the largest memory chip maker in the world. Demand from AI servers is the main driver of the chip market."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1014",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung and Apple patent dispute ends",
+          "textBody" : "Samsung and Apple ended a patent dispute over smartphone design. The companies did not disclose the terms. The long legal fight between Apple and Samsung shaped the smartphone market for a decade."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1015",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Galaxy Fold durability tested",
+          "textBody" : "A durability test of the Galaxy Z Fold showed the hinge and the inner screen survived two hundred thousand folds. Samsung said the fold display uses ultra thin glass. The phone also got an improved camera."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1016",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung mobile chief on AI phones",
+          "textBody" : "The head of Samsung mobile business said AI features will be available on more Galaxy phones. Galaxy AI includes live translation and photo editing. The company wants to bring AI to the mid range smartphone market."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1017",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung opens research center in India",
+          "textBody" : "Samsung opened a new research center in Bengaluru, India, focused on AI and camera software for Galaxy devices. The company employs thousands of engineers in India. The center will also work on smartphone display technology."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1018",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung quarterly results beat forecasts",
+          "textBody" : "Samsung Electronics quarterly results beat market forecasts thanks to the chip and mobile divisions. Operating profit rose compared with last year. The company said demand for Galaxy smartphones and memory chips was strong."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1019",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Google Pixel and Samsung Galaxy comparison",
+          "textBody" : "Reviewers compared the Google Pixel and the Samsung Galaxy S phone. The Galaxy phone has a brighter display, while the Google phone has a strong camera. Both smartphones run Android with AI features."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1020",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung watch and ring ecosystem",
+          "textBody" : "Samsung is building a health ecosystem with the Galaxy Watch and the Galaxy Ring. The company said the devices share data through the Samsung Health app. The watch remains the most popular wearable device of the company."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1021",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung chip plant in Texas delayed",
+          "textBody" : "The Samsung chip plant in Taylor, Texas, faces a delay as the company waits for customers. The chip factory is part of a large US investment. Samsung said production will start when the market improves."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1022",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Lee Jae-yong position at Samsung strengthened",
+          "textBody" : "Court ruling strengthened the position of Lee Jae-yong as Samsung chairman. Lee leads the company strategy in chips, mobile and display. Investors said the decision reduces uncertainty for the company."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1023",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung Galaxy A phones popular in India",
+          "textBody" : "Galaxy A phones are the best selling Samsung smartphones in India. The company offers a large display and a good camera at a low price. The India smartphone market is very competitive with Chinese brands."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1024",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung display for foldable phones",
+          "textBody" : "Samsung Display presented a new foldable screen for future Galaxy Fold phones. The display is thinner and has a less visible crease. The company plans to supply screens to other phone makers too."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1025",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung and Nvidia memory deal",
+          "textBody" : "Samsung passed tests to supply high bandwidth memory chips to Nvidia. The deal is important for the Samsung chip business. AI demand changed the memory market this year."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1026",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung camera sensor 200 megapixels",
+          "textBody" : "Samsung introduced a new 200 megapixel camera sensor for smartphones. The ISOCELL sensor will appear in Galaxy phones and in phones of other brands. The company said the camera improves low light photos."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1027",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Galaxy Fold software update adds AI",
+          "textBody" : "A software update for the Galaxy Z Fold adds Galaxy AI features and improves multitasking on the large screen. Samsung said the fold phone now supports more Google apps on the inner display."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1028",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung expands smartphone recycling program",
+          "textBody" : "Samsung expanded its smartphone recycling program in Europe and India. Customers can return an old phone and get a discount on a new Galaxy device. The company said the program reduces electronic waste."
+        }
+      },
+      {
+        "_index" : "hb",
+        "_id" : "1029",
+        "_score" : 1.0,
+        "_source" : {
+          "title" : "Samsung market share in Europe",
+          "textBody" : "Samsung increased its smartphone market share in Europe, ahead of Apple. Galaxy S and Galaxy A phones sold well. The company said the Galaxy Watch also gained share in the wearable market."
+        }
+      }
+    ]
+  }
+}
